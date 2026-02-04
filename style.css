@@ -1,0 +1,160 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f4f9f4;
+}
+
+header {
+  background: #2e7d32;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  background: #388e3c;
+  list-style: none;
+  margin: 0;
+  padding: 10px;
+}
+
+nav ul li {
+  margin: 0 15px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+section {
+  padding: 20px;
+}
+
+form {
+  max-width: 400px;
+  background: white;
+  padding: 15px;
+  border-radius: 5px;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+}
+
+select, input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+}
+
+button {
+  margin-top: 15px;
+  padding: 10px;
+  width: 100%;
+  background: #2e7d32;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+#recommendations {
+  margin-top: 15px;
+  background: #e8f5e9;
+  padding: 10px;
+}
+
+#plantList {
+  display: flex;
+  gap: 10px;
+}
+
+.plant {
+  padding: 10px;
+  background: #c8e6c9;
+  cursor: grab;
+  border-radius: 5px;
+}
+
+#gardenArea {
+  margin-top: 20px;
+  min-height: 200px;
+  border: 2px dashed #2e7d32;
+  padding: 10px;
+  background: white;
+}
+
+.planted {
+  background: #81c784;
+  margin: 5px;
+  padding: 5px;
+  display: inline-block;
+}
+
+footer {
+  text-align: center;
+  background: #2e7d32;
+  color: white;
+  padding: 10px;
+}
+
+/* ===== DARK MODE ===== */
+body.dark {
+  background: #121212;
+  color: #e0e0e0;
+}
+
+body.dark header,
+body.dark footer {
+  background: #1b5e20;
+}
+
+body.dark nav {
+  background: #1b5e20;
+}
+
+body.dark nav ul li a {
+  color: #ffffff;
+}
+
+body.dark section {
+  background: #1e1e1e;
+}
+
+body.dark form {
+  background: #2c2c2c;
+}
+
+body.dark #gardenArea {
+  background: #2c2c2c;
+  border-color: #81c784;
+}
+
+body.dark .plant {
+  background: #388e3c;
+}
+
+body.dark .planted {
+  background: #4caf50;
+}
+
+body.dark button {
+  background: #66bb6a;
+  color: black;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  #plantList {
+    flex-direction: column;
+  }
+}

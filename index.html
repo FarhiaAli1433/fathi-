@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Interactive Garden Planner</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🌱 Interactive Garden Planner</h1>
+  <p>Design your garden smartly</p>
+</header>
+
+<nav>
+  <ul>
+     <li><a href="#about">about as</a></li>
+    <li><a href="#settings">Settings</a></li>
+    <li><a href="#planner">Planner</a></li>
+    <li><a href="#reminders">Reminders</a></li>
+    
+  </ul>
+  <button id="themeToggle">🌙 Dark Mode</button>
+</nav>
+
+<section id="about" style="border-left: 5px solid #2e7d32;
+ background: #e8f5e9; padding: 20px; margin: 20px auto; max-width: 800px;
+  border-radius: 8px; color: #333; font-family: Arial, sans-serif;">
+  <h2 style="margin-top: 0; color: #2e7d32;">About Project</h2>
+  <div style="line-height: 1.6;">
+    <p><strong>Name:</strong> Fathi Ahmed Ibrahim</p>
+    <p><strong>ID:</strong> C5240037</p>
+    <p><strong>University:</strong> Jamhuuriya University</p>
+    <p><strong>Class:</strong> CM241</p>
+    <p><strong>Project Title:</strong> Interactive Garden Planner</p>
+    <hr style="border: 0; border-top: 1px solid #ccc; margin: 10px 0;">
+    <p>This system helps users design a virtual garden with
+       recommendations based on climate and soil, along with care reminders.</p>
+  </div>
+</section>
+
+<section id="settings">
+  <h2>Garden Settings</h2>
+
+  <form id="gardenForm">
+    <label>Climate</label>
+    <select id="climate" required>
+      <option value="">Select climate</option>
+      <option value="tropical">Tropical</option>
+      <option value="dry">Dry</option>
+      <option value="temperate">Temperate</option>
+    </select>
+
+    <label>Soil Type</label>
+    <select id="soil" required>
+      <option value="">Select soil</option>
+      <option value="sandy">Sandy</option>
+      <option value="clay">Clay</option>
+      <option value="loam">Loam</option>
+    </select>
+
+    <button type="submit">Get Recommendations</button>
+  </form>
+
+  <div id="recommendations"></div>
+</section>
+
+<section id="planner">
+  <h2>Garden Planner</h2>
+
+  <div id="plantList">
+    <div class="plant" draggable="true">🌼 Flower</div>
+    <div class="plant" draggable="true">🌿 Herb</div>
+    <div class="plant" draggable="true">🥕 Vegetable</div>
+  </div>
+
+  <div id="gardenArea">
+    Drop plants here
+  </div>
+</section>
+
+<section id="reminders">
+  <h2>Watering & Care Reminders</h2>
+
+  <input type="text" id="reminderText" placeholder="Enter reminder">
+  <button id="addReminder">Add Reminder</button>
+
+  <ul id="reminderList"></ul>
+</section>
+
+<footer>
+  <p>© 2026 Interactive Garden Planner</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
